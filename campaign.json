@@ -1,14 +1,21 @@
 {
   "goal": 21000,
-  "updated": "2026-11-26",
-  "supporters": 1,
+  "updated": "2026-11-28",
+  "supporters": 2,
   "entries": [
     {
       "date": "Reported 2026-11-26",
       "gross": 1.31,
-      "fees": null,
-      "refund": null,
+      "fees": 0,
+      "refund": 0,
       "original": "£1.00 GBP · reported by campaign owner; USD estimate"
+    },
+    {
+      "date": "Reported 2026-11-28",
+      "gross": 1,
+      "fees": 0,
+      "refund": 0,
+      "original": "$1.00 USD · reported by campaign owner"
     }
   ]
 }
